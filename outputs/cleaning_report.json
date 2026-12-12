@@ -1,0 +1,50 @@
+{
+  "raw_row_count": 2403,
+  "cleaned_row_count": 2400,
+  "duplicate_tx_ids_found": 3,
+  "rows_removed": 3,
+  "negative_amounts_fixed": 2,
+  "missing_values_before": {
+    "Transaction_ID": 0,
+    "Timestamp": 0,
+    "Customer_ID": 0,
+    "Amount_USD": 0,
+    "Merchant_Category": 1,
+    "Channel": 1,
+    "Country": 0,
+    "Distance_From_Home_km": 1,
+    "Customer_Age": 0,
+    "Account_Tenure_Months": 0,
+    "Velocity_1h": 0,
+    "Avg_Spend_30d_USD": 0,
+    "Is_Foreign": 0,
+    "Is_Night_Tx": 0,
+    "Device_Trust_Score": 1,
+    "Is_Fraud": 0
+  },
+  "missing_values_after": {
+    "Transaction_ID": 0,
+    "Timestamp": 0,
+    "Customer_ID": 0,
+    "Amount_USD": 0,
+    "Merchant_Category": 0,
+    "Channel": 0,
+    "Country": 0,
+    "Distance_From_Home_km": 0,
+    "Customer_Age": 0,
+    "Account_Tenure_Months": 0,
+    "Velocity_1h": 0,
+    "Avg_Spend_30d_USD": 0,
+    "Is_Foreign": 0,
+    "Is_Night_Tx": 0,
+    "Device_Trust_Score": 0,
+    "Is_Fraud": 0
+  },
+  "cleaning_steps_applied": [
+    "Removed duplicate Transaction_ID records and sorted chronologically by Timestamp",
+    "Sanitized negative Amount_USD anomalies using absolute magnitude validation",
+    "Imputed missing Merchant_Category and Channel with 'Unknown'",
+    "Imputed missing Distance_From_Home_km and Device_Trust_Score with dataset medians",
+    "Derived Hour_of_Day, Month, Amount_to_Avg_Ratio, Log_Amount, and High_Velocity_Flag"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "classification_task": {
+    "target": "Is_Fraud (1 = Fraudulent, 0 = Legitimate)",
+    "decision_threshold": 0.3,
+    "train_samples": 1920,
+    "test_samples": 480,
+    "test_fraud_cases": 17,
+    "features_used": [
+      "Log_Amount",
+      "Amount_to_Avg_Ratio",
+      "Log_Distance_km",
+      "Velocity_1h",
+      "Device_Trust_Score",
+      "Account_Tenure_Months",
+      "Is_Foreign",
+      "Is_Night_Tx",
+      "Channel_Online Web",
+      "Channel_Wire Transfer",
+      "Channel_POS Terminal",
+      "Merchant_Digital Goods & Crypto",
+      "Merchant_Electronics",
+      "Merchant_Luxury Retail",
+      "Merchant_Grocery"
+    ],
+    "logistic_regression": {
+      "accuracy": 0.9167,
+      "precision": 0.2444,
+      "recall": 0.6471,
+      "f1_score": 0.3548,
+      "roc_auc": 0.9324,
+      "confusion_matrix": {
+        "tn": 429,
+        "fp": 34,
+        "fn": 6,
+        "tp": 11
+      }
+    },
+    "naive_bayes": {
+      "accuracy": 0.9417,
+      "precision": 0.3103,
+      "recall": 0.5294,
+      "f1_score": 0.3913,
+      "roc_auc": 0.923,
+      "confusion_matrix": {
+        "tn": 443,
+        "fp": 20,
+        "fn": 8,
+        "tp": 9
+      }
+    },
+    "financial_impact_test": {
+      "prevented_fraud_usd": 4226.91,
+      "missed_fraud_usd": 1088.62
+    },
+    "top_feature_weights": [
+      {
+        "feature": "Amount_to_Avg_Ratio",
+        "weight": 0.8738,
+        "abs_weight": 0.8738
+      },
+      {
+        "feature": "Is_Foreign",
+        "weight": 0.7985,
+        "abs_weight": 0.7985
+      },
+      {
+        "feature": "Device_Trust_Score",
+        "weight": -0.6294,
+        "abs_weight": 0.6294
+      },
+      {
+        "feature": "Account_Tenure_Months",
+        "weight": -0.3484,
+        "abs_weight": 0.3484
+      },
+      {
+        "feature": "Merchant_Electronics",
+        "weight": 0.3455,
+        "abs_weight": 0.3455
+      },
+      {
+        "feature": "Is_Night_Tx",
+        "weight": 0.2741,
+        "abs_weight": 0.2741
+      },
+      {
+        "feature": "Velocity_1h",
+        "weight": 0.2686,
+        "abs_weight": 0.2686
+      },
+      {
+        "feature": "Merchant_Luxury Retail",
+        "weight": 0.2454,
+        "abs_weight": 0.2454
+      },
+      {
+        "feature": "Merchant_Digital Goods & Crypto",
+        "weight": 0.2228,
+        "abs_weight": 0.2228
+      },
+      {
+        "feature": "Channel_Wire Transfer",
+        "weight": 0.2114,
+        "abs_weight": 0.2114
+      },
+      {
+        "feature": "Channel_Online Web",
+        "weight": 0.1869,
+        "abs_weight": 0.1869
+      },
+      {
+        "feature": "Channel_POS Terminal",
+        "weight": 0.1142,
+        "abs_weight": 0.1142
+      }
+    ]
+  },
+  "regression_task": {
+    "target": "Log Fraud Exposure Risk (log1p USD loss)",
+    "ridge_regression": {
+      "mae_log_usd": 0.352,
+      "rmse_log_usd": 0.865,
+      "r2_score": 0.2074
+    }
+  }
+}

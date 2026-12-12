@@ -1,0 +1,331 @@
+{
+  "total_transactions": 2400,
+  "fraud_count": 86,
+  "fraud_rate_pct": 3.58,
+  "total_volume_usd": 232096.11,
+  "fraud_exposure_usd": 18570.36,
+  "foreign_vs_domestic_rate_pct": {
+    "foreign": 6.89,
+    "domestic": 0.9
+  },
+  "night_vs_day_rate_pct": {
+    "night": 9.4,
+    "day": 2.95
+  },
+  "profile_comparison": {
+    "fraud_mean_amount_usd": 215.93,
+    "legit_mean_amount_usd": 92.28,
+    "fraud_median_distance_km": 820.2,
+    "legit_median_distance_km": 48.0,
+    "fraud_mean_trust_score": 0.651,
+    "legit_mean_trust_score": 0.78,
+    "fraud_mean_velocity_1h": 1.56,
+    "legit_mean_velocity_1h": 1.13
+  },
+  "by_channel": [
+    {
+      "Channel": "Wire Transfer",
+      "total_tx": 129,
+      "fraud_tx": 9,
+      "fraud_exposure_usd": 1818.43,
+      "fraud_rate_pct": 6.98
+    },
+    {
+      "Channel": "Online Web",
+      "total_tx": 640,
+      "fraud_tx": 31,
+      "fraud_exposure_usd": 6975.96,
+      "fraud_rate_pct": 4.84
+    },
+    {
+      "Channel": "POS Terminal",
+      "total_tx": 617,
+      "fraud_tx": 23,
+      "fraud_exposure_usd": 4930.51,
+      "fraud_rate_pct": 3.73
+    },
+    {
+      "Channel": "Mobile App",
+      "total_tx": 771,
+      "fraud_tx": 18,
+      "fraud_exposure_usd": 3281.88,
+      "fraud_rate_pct": 2.33
+    },
+    {
+      "Channel": "ATM",
+      "total_tx": 242,
+      "fraud_tx": 5,
+      "fraud_exposure_usd": 1563.58,
+      "fraud_rate_pct": 2.07
+    },
+    {
+      "Channel": "Unknown",
+      "total_tx": 1,
+      "fraud_tx": 0,
+      "fraud_exposure_usd": 0.0,
+      "fraud_rate_pct": 0.0
+    }
+  ],
+  "by_merchant": [
+    {
+      "Merchant_Category": "Electronics",
+      "total_tx": 323,
+      "fraud_tx": 24,
+      "fraud_exposure_usd": 4690.6,
+      "fraud_rate_pct": 7.43
+    },
+    {
+      "Merchant_Category": "Digital Goods & Crypto",
+      "total_tx": 179,
+      "fraud_tx": 12,
+      "fraud_exposure_usd": 2825.45,
+      "fraud_rate_pct": 6.7
+    },
+    {
+      "Merchant_Category": "Luxury Retail",
+      "total_tx": 204,
+      "fraud_tx": 13,
+      "fraud_exposure_usd": 4367.0,
+      "fraud_rate_pct": 6.37
+    },
+    {
+      "Merchant_Category": "Travel",
+      "total_tx": 280,
+      "fraud_tx": 7,
+      "fraud_exposure_usd": 1137.75,
+      "fraud_rate_pct": 2.5
+    },
+    {
+      "Merchant_Category": "Dining",
+      "total_tx": 524,
+      "fraud_tx": 13,
+      "fraud_exposure_usd": 2368.39,
+      "fraud_rate_pct": 2.48
+    },
+    {
+      "Merchant_Category": "Utilities",
+      "total_tx": 318,
+      "fraud_tx": 7,
+      "fraud_exposure_usd": 768.67,
+      "fraud_rate_pct": 2.2
+    },
+    {
+      "Merchant_Category": "Grocery",
+      "total_tx": 571,
+      "fraud_tx": 10,
+      "fraud_exposure_usd": 2412.5,
+      "fraud_rate_pct": 1.75
+    },
+    {
+      "Merchant_Category": "Unknown",
+      "total_tx": 1,
+      "fraud_tx": 0,
+      "fraud_exposure_usd": 0.0,
+      "fraud_rate_pct": 0.0
+    }
+  ],
+  "by_country": [
+    {
+      "Country": "United Kingdom",
+      "total_tx": 311,
+      "fraud_tx": 28,
+      "fraud_exposure_usd": 7324.99,
+      "fraud_rate_pct": 9.0
+    },
+    {
+      "Country": "Brazil",
+      "total_tx": 91,
+      "fraud_tx": 6,
+      "fraud_exposure_usd": 964.8,
+      "fraud_rate_pct": 6.59
+    },
+    {
+      "Country": "Nigeria",
+      "total_tx": 76,
+      "fraud_tx": 5,
+      "fraud_exposure_usd": 1517.96,
+      "fraud_rate_pct": 6.58
+    },
+    {
+      "Country": "Singapore",
+      "total_tx": 129,
+      "fraud_tx": 8,
+      "fraud_exposure_usd": 1746.8,
+      "fraud_rate_pct": 6.2
+    },
+    {
+      "Country": "Germany",
+      "total_tx": 195,
+      "fraud_tx": 12,
+      "fraud_exposure_usd": 2373.59,
+      "fraud_rate_pct": 6.15
+    },
+    {
+      "Country": "Canada",
+      "total_tx": 272,
+      "fraud_tx": 15,
+      "fraud_exposure_usd": 1953.86,
+      "fraud_rate_pct": 5.51
+    },
+    {
+      "Country": "United States",
+      "total_tx": 1326,
+      "fraud_tx": 12,
+      "fraud_exposure_usd": 2688.36,
+      "fraud_rate_pct": 0.9
+    }
+  ],
+  "hourly_fraud_rate": [
+    {
+      "Hour_of_Day": 0,
+      "total_tx": 42,
+      "fraud_tx": 4,
+      "fraud_rate_pct": 9.52
+    },
+    {
+      "Hour_of_Day": 1,
+      "total_tx": 27,
+      "fraud_tx": 1,
+      "fraud_rate_pct": 3.7
+    },
+    {
+      "Hour_of_Day": 2,
+      "total_tx": 35,
+      "fraud_tx": 6,
+      "fraud_rate_pct": 17.14
+    },
+    {
+      "Hour_of_Day": 3,
+      "total_tx": 21,
+      "fraud_tx": 0,
+      "fraud_rate_pct": 0.0
+    },
+    {
+      "Hour_of_Day": 4,
+      "total_tx": 18,
+      "fraud_tx": 3,
+      "fraud_rate_pct": 16.67
+    },
+    {
+      "Hour_of_Day": 5,
+      "total_tx": 30,
+      "fraud_tx": 4,
+      "fraud_rate_pct": 13.33
+    },
+    {
+      "Hour_of_Day": 6,
+      "total_tx": 58,
+      "fraud_tx": 3,
+      "fraud_rate_pct": 5.17
+    },
+    {
+      "Hour_of_Day": 7,
+      "total_tx": 68,
+      "fraud_tx": 2,
+      "fraud_rate_pct": 2.94
+    },
+    {
+      "Hour_of_Day": 8,
+      "total_tx": 143,
+      "fraud_tx": 2,
+      "fraud_rate_pct": 1.4
+    },
+    {
+      "Hour_of_Day": 9,
+      "total_tx": 157,
+      "fraud_tx": 4,
+      "fraud_rate_pct": 2.55
+    },
+    {
+      "Hour_of_Day": 10,
+      "total_tx": 163,
+      "fraud_tx": 1,
+      "fraud_rate_pct": 0.61
+    },
+    {
+      "Hour_of_Day": 11,
+      "total_tx": 184,
+      "fraud_tx": 4,
+      "fraud_rate_pct": 2.17
+    },
+    {
+      "Hour_of_Day": 12,
+      "total_tx": 167,
+      "fraud_tx": 5,
+      "fraud_rate_pct": 2.99
+    },
+    {
+      "Hour_of_Day": 13,
+      "total_tx": 153,
+      "fraud_tx": 2,
+      "fraud_rate_pct": 1.31
+    },
+    {
+      "Hour_of_Day": 14,
+      "total_tx": 155,
+      "fraud_tx": 6,
+      "fraud_rate_pct": 3.87
+    },
+    {
+      "Hour_of_Day": 15,
+      "total_tx": 132,
+      "fraud_tx": 1,
+      "fraud_rate_pct": 0.76
+    },
+    {
+      "Hour_of_Day": 16,
+      "total_tx": 151,
+      "fraud_tx": 5,
+      "fraud_rate_pct": 3.31
+    },
+    {
+      "Hour_of_Day": 17,
+      "total_tx": 149,
+      "fraud_tx": 9,
+      "fraud_rate_pct": 6.04
+    },
+    {
+      "Hour_of_Day": 18,
+      "total_tx": 139,
+      "fraud_tx": 8,
+      "fraud_rate_pct": 5.76
+    },
+    {
+      "Hour_of_Day": 19,
+      "total_tx": 99,
+      "fraud_tx": 3,
+      "fraud_rate_pct": 3.03
+    },
+    {
+      "Hour_of_Day": 20,
+      "total_tx": 71,
+      "fraud_tx": 3,
+      "fraud_rate_pct": 4.23
+    },
+    {
+      "Hour_of_Day": 21,
+      "total_tx": 105,
+      "fraud_tx": 3,
+      "fraud_rate_pct": 2.86
+    },
+    {
+      "Hour_of_Day": 22,
+      "total_tx": 72,
+      "fraud_tx": 3,
+      "fraud_rate_pct": 4.17
+    },
+    {
+      "Hour_of_Day": 23,
+      "total_tx": 61,
+      "fraud_tx": 4,
+      "fraud_rate_pct": 6.56
+    }
+  ],
+  "key_insights": [
+    "Overall fraud rate is 3.58% (86 of 2,400 transactions), representing $18,570.36 in fraud exposure.",
+    "Average fraudulent transaction ($215.93) is significantly higher than legitimate transactions ($92.28).",
+    "Highest-risk channel is 'Wire Transfer' (6.98% fraud rate); highest-risk category is 'Electronics' (7.43%).",
+    "Foreign transactions experience a 6.89% fraud rate vs. 0.9% for domestic transactions.",
+    "Late-night transactions (23:00\u201305:00) show a 9.4% fraud rate vs. 2.95% during daytime hours."
+  ]
+}
